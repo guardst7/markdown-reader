@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Markdown Reader</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Reading-progress ribbon (the app's signature element) -->
+  <div id="ribbon-track"><div id="ribbon-fill"></div></div>
+
+  <div id="shell">
+
+    <header id="toolbar">
+      <div class="toolbar-left">
+        <span class="brand">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 3.5C4 2.67 4.67 2 5.5 2H16l4 4v14.5c0 .83-.67 1.5-1.5 1.5h-13A1.5 1.5 0 0 1 4 20.5v-17Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+            <path d="M16 2v4h4" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+            <path d="M7.5 12h9M7.5 15.5h6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+          </svg>
+          <span>Markdown Reader</span>
+        </span>
+      </div>
+
+      <div class="toolbar-center">
+        <span id="doc-title">No document open</span>
+      </div>
+
+      <div class="toolbar-right">
+        <div class="recent-wrap">
+          <button id="btn-recent" class="btn" title="Recent files">Recent ▾</button>
+          <div id="recent-menu" class="menu hidden"></div>
+        </div>
+        <button id="btn-reload" class="btn" title="Reload current file">⟳ Reload</button>
+        <button id="btn-open" class="btn btn-primary" title="Open a Markdown file (Ctrl+O)">Open File</button>
+        <span class="divider"></span>
+        <button id="btn-zoom-out" class="btn icon-btn" title="Decrease text size">A−</button>
+        <button id="btn-zoom-in" class="btn icon-btn" title="Increase text size">A+</button>
+        <button id="btn-theme" class="btn icon-btn" title="Toggle light / dark">◐</button>
+      </div>
+    </header>
+
+    <div id="body-row">
+      <aside id="sidebar">
+        <div class="sidebar-heading">Contents</div>
+        <nav id="toc"><p class="empty-hint">Open a Markdown file to see its outline here.</p></nav>
+      </aside>
+
+      <main id="content-wrap">
+        <div id="content" class="markdown-body">
+          <div id="empty-state">
+            <div class="empty-mark">＝</div>
+            <h1>Markdown Reader</h1>
+            <p>A clean, distraction-free way to read <code>.md</code> files.</p>
+            <button id="btn-open-empty" class="btn btn-primary btn-large">Open a Markdown File</button>
+            <p class="hint">or drag a file onto this window · Ctrl+O</p>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <div id="toast" class="hidden"></div>
+
+  <style id="pygments-style"></style>
+  <script src="app.js"></script>
+</body>
+</html>

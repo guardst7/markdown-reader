@@ -1,0 +1,10 @@
+pywebview==5.3.2
+markdown==3.7
+Pygments==2.18.0
+pyinstaller==6.10.0
+
+# Windows-only: pywebview's "edgechromium" backend uses this (via .NET/
+# WinForms) for native file-open dialogs. Installed automatically as a
+# pywebview dependency on Windows, but pinned here explicitly so PyInstaller
+# always finds it at build time.
+pythonnet==3.0.5; sys_platform == "win32"
