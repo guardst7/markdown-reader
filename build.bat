@@ -115,6 +115,15 @@ if not exist "dist\MarkdownReader\MarkdownReader.exe" (
 
 echo.
 echo ============================================================
+copy /y "LICENSE" "dist\MarkdownReader\LICENSE" >nul
+if errorlevel 1 (
+    echo.
+    echo ============================================================
+    echo  BUILD FAILED - Could not copy LICENSE to the distribution folder.
+    echo ============================================================
+    pause
+    exit /b 1
+)
 echo  Build complete!
 echo  Your app is at: dist\MarkdownReader\MarkdownReader.exe
 echo  Copy the whole "MarkdownReader" folder wherever you like,

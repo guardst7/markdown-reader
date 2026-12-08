@@ -43,3 +43,9 @@ build option, and troubleshooting.
 - "Open with Markdown Reader" support from File Explorer (after building
   the `.exe`)
 - 100% local — no internet connection, accounts, or telemetry
+
+## Licensing
+
+Markdown Reader is free to download, install and use for noncommercial purposes. The source code is publicly available, but modification, redistribution and commercial exploitation are not authorized under the [PolyForm Strict License 1.0.0](LICENSE).
+
+Third-party components remain governed by their respective licenses.
